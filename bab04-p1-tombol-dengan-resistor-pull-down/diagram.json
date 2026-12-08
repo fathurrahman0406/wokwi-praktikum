@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 280,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 120,
+      "left": 330,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rpd",
+      "top": 190.5,
+      "left": 387,
+      "rotate": 90,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 78,
+      "left": 165,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rl",
+      "top": 160.0,
+      "left": 157,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "btn:1.l",
+      "uno:5V",
+      "red",
+      [
+        "h-30",
+        "v87",
+        "h60",
+        "v290",
+        "h-140",
+        "v-38.5"
+      ]
+    ],
+    [
+      "btn:2.r",
+      "uno:2",
+      "green",
+      [
+        "h10",
+        "h-7",
+        "v98",
+        "h-103.5",
+        "v39"
+      ]
+    ],
+    [
+      "btn:2.r",
+      "rpd:1",
+      "green",
+      [
+        "h23.4",
+        "v18.5"
+      ]
+    ],
+    [
+      "rpd:2",
+      "uno:GND.2",
+      "black",
+      [
+        "v20.7",
+        "h29.6",
+        "v270",
+        "h-220.5",
+        "v-48.5"
+      ]
+    ],
+    [
+      "led0:A",
+      "rl:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rl:2",
+      "uno:13",
+      "green",
+      [
+        "v12",
+        "h-5.4",
+        "v78.2"
+      ]
+    ],
+    [
+      "led0:C",
+      "uno:GND.1",
+      "black",
+      [
+        "v6",
+        "h-4.5",
+        "v163"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

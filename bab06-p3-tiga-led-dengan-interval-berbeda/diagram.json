@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 270,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 68,
+      "left": 135,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled0",
+      "top": 150.0,
+      "left": 127,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 68,
+      "left": 181,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled1",
+      "top": 150.0,
+      "left": 173,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 68,
+      "left": 227,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled2",
+      "top": 150.0,
+      "left": 219,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "led0:A",
+      "rled0:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled0:2",
+      "uno:13",
+      "green",
+      [
+        "v67.2",
+        "h24.6",
+        "v23"
+      ]
+    ],
+    [
+      "led1:A",
+      "rled1:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled1:2",
+      "uno:12",
+      "green",
+      [
+        "v59.2",
+        "h-11.9",
+        "v31"
+      ]
+    ],
+    [
+      "led2:A",
+      "rled2:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled2:2",
+      "uno:11",
+      "green",
+      [
+        "v67.2",
+        "h-48.4",
+        "v23"
+      ]
+    ],
+    [
+      "led0:C",
+      "led1:C",
+      "black",
+      [
+        "v5",
+        "h46",
+        "v-5"
+      ]
+    ],
+    [
+      "led1:C",
+      "led2:C",
+      "black",
+      [
+        "v5",
+        "h46",
+        "v-5"
+      ]
+    ],
+    [
+      "led0:C",
+      "uno:GND.1",
+      "black",
+      [
+        "v5",
+        "h25.5",
+        "v164"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

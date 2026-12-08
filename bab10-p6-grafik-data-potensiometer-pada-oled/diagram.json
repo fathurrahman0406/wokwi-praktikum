@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 60,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": 340,
+      "left": 110,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 360,
+      "left": 300,
+      "rotate": 180,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "oled:SDA",
+      "uno:A4",
+      "blue",
+      []
+    ],
+    [
+      "oled:SCL",
+      "uno:A5",
+      "yellow",
+      []
+    ],
+    [
+      "oled:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "oled:GND",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "pot:SIG",
+      "uno:A0",
+      "green",
+      [
+        "v-71.5",
+        "h-69",
+        "v-48.5"
+      ]
+    ],
+    [
+      "pot:VCC",
+      "oled:VCC",
+      "red",
+      []
+    ],
+    [
+      "pot:GND",
+      "oled:GND",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

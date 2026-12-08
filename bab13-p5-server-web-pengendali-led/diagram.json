@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 80,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r0",
+      "top": 64,
+      "left": 220.5,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "l0",
+      "top": 20,
+      "left": 295,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 144,
+      "left": 220.5,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "l1",
+      "top": 100,
+      "left": 295,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 224,
+      "left": 220.5,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "l2",
+      "top": 180,
+      "left": 295,
+      "attrs": {
+        "color": "red"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:D23",
+      "r0:1",
+      "green",
+      [
+        "h10",
+        "v-34.3",
+        "h49.2"
+      ]
+    ],
+    [
+      "r0:2",
+      "l0:A",
+      "green",
+      [
+        "h40.7",
+        "v-7.7"
+      ]
+    ],
+    [
+      "l0:C",
+      "esp:GND.1",
+      "black",
+      [
+        "v10",
+        "h70",
+        "v228",
+        "h-190",
+        "v-71",
+        "h-28.7"
+      ]
+    ],
+    [
+      "esp:D19",
+      "r1:1",
+      "green",
+      [
+        "h18",
+        "v-2.5",
+        "h41.2"
+      ]
+    ],
+    [
+      "r1:2",
+      "l1:A",
+      "green",
+      [
+        "h40.7",
+        "v-7.7"
+      ]
+    ],
+    [
+      "l1:C",
+      "esp:GND.1",
+      "black",
+      [
+        "v14",
+        "h70",
+        "v150",
+        "h-190",
+        "v-77",
+        "h-28.7"
+      ]
+    ],
+    [
+      "esp:D18",
+      "r2:1",
+      "green",
+      [
+        "h26",
+        "v68",
+        "h33.2"
+      ]
+    ],
+    [
+      "r2:2",
+      "l2:A",
+      "green",
+      [
+        "h40.7",
+        "v-7.7"
+      ]
+    ],
+    [
+      "l2:C",
+      "esp:GND.1",
+      "black",
+      [
+        "v18",
+        "h70",
+        "v72",
+        "h-190",
+        "v-83",
+        "h-28.7"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

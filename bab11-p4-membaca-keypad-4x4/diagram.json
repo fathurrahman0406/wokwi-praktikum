@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 120,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "kp",
+      "top": 20,
+      "left": 20,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "kp:R1",
+      "uno:9",
+      "blue",
+      [
+        "v10",
+        "h190",
+        "v-268",
+        "h183",
+        "v29"
+      ]
+    ],
+    [
+      "kp:R2",
+      "uno:8",
+      "blue",
+      [
+        "v15",
+        "h180",
+        "v-279",
+        "h193",
+        "v35"
+      ]
+    ],
+    [
+      "kp:R3",
+      "uno:7",
+      "blue",
+      [
+        "v20",
+        "h170.5",
+        "v-290",
+        "h209",
+        "v41"
+      ]
+    ],
+    [
+      "kp:R4",
+      "uno:6",
+      "blue",
+      [
+        "v25",
+        "h161",
+        "v-301",
+        "h218.5",
+        "v47"
+      ]
+    ],
+    [
+      "kp:C1",
+      "uno:5",
+      "green",
+      [
+        "v30",
+        "h151.5",
+        "v-312",
+        "h228",
+        "v53"
+      ]
+    ],
+    [
+      "kp:C2",
+      "uno:4",
+      "green",
+      [
+        "v35",
+        "h142",
+        "v-323",
+        "h237.5",
+        "v59"
+      ]
+    ],
+    [
+      "kp:C3",
+      "uno:3",
+      "green",
+      [
+        "v40",
+        "h132.2",
+        "v-334",
+        "h247",
+        "v65"
+      ]
+    ],
+    [
+      "kp:C4",
+      "uno:2",
+      "green",
+      [
+        "v45",
+        "h122.5",
+        "v-345",
+        "h256.5",
+        "v71"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

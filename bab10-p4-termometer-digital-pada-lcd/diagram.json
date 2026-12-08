@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 280,
+      "left": 100,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": 70,
+      "left": 100,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 120,
+      "left": 440,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "lcd:SDA",
+      "uno:A4",
+      "blue",
+      [
+        "h-54",
+        "v404",
+        "h296",
+        "v-53.5"
+      ]
+    ],
+    [
+      "lcd:SCL",
+      "uno:A5",
+      "yellow",
+      [
+        "h-64",
+        "v404.5",
+        "h315.5",
+        "v-63.5"
+      ]
+    ],
+    [
+      "lcd:VCC",
+      "uno:5V",
+      "red",
+      [
+        "h-44",
+        "v403.5",
+        "h200",
+        "v-43.5"
+      ]
+    ],
+    [
+      "lcd:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "h-34",
+        "v403",
+        "h199.5",
+        "v-33.5"
+      ]
+    ],
+    [
+      "dht:SDA",
+      "uno:2",
+      "green",
+      [
+        "v20.1",
+        "h-128",
+        "v34"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v20",
+        "h65",
+        "v290.1",
+        "h-260",
+        "v-73.5"
+      ]
+    ],
+    [
+      "dht:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v28",
+        "h46.2",
+        "v292.1",
+        "h-260.5",
+        "v-83.5"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

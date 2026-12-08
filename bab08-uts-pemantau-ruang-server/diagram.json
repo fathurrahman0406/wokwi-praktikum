@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 300,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 78,
+      "left": 115,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled0",
+      "top": 160.0,
+      "left": 107,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 78,
+      "left": 155,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled1",
+      "top": 160.0,
+      "left": 147,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 78,
+      "left": 195,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled2",
+      "top": 160.0,
+      "left": 187,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz",
+      "top": 110,
+      "left": 248,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 100,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 200,
+      "left": 400,
+      "rotate": 90,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 590,
+      "left": 250,
+      "rotate": 180,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "led0:A",
+      "rled0:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled0:2",
+      "uno:10",
+      "green",
+      [
+        "v87.2",
+        "h73.1",
+        "v23"
+      ]
+    ],
+    [
+      "led1:A",
+      "rled1:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled1:2",
+      "uno:9",
+      "green",
+      [
+        "v79.2",
+        "h42.6",
+        "v31"
+      ]
+    ],
+    [
+      "led2:A",
+      "rled2:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled2:2",
+      "uno:8",
+      "green",
+      [
+        "v71.2",
+        "h12.6",
+        "v39"
+      ]
+    ],
+    [
+      "led0:C",
+      "led1:C",
+      "black",
+      [
+        "v5",
+        "h40",
+        "v-5"
+      ]
+    ],
+    [
+      "led1:C",
+      "led2:C",
+      "black",
+      [
+        "v5",
+        "h40",
+        "v-5"
+      ]
+    ],
+    [
+      "led0:C",
+      "uno:GND.1",
+      "black",
+      [
+        "v5",
+        "h45.5",
+        "v184"
+      ]
+    ],
+    [
+      "bz:2",
+      "uno:11",
+      "orange",
+      [
+        "v36",
+        "h-81",
+        "v79"
+      ]
+    ],
+    [
+      "bz:1",
+      "led2:C",
+      "black",
+      [
+        "v6",
+        "h-65",
+        "v-80"
+      ]
+    ],
+    [
+      "dht:SDA",
+      "uno:4",
+      "green",
+      [
+        "v10",
+        "h-77",
+        "v84.1"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v20",
+        "h75",
+        "v305.1",
+        "h-200",
+        "v-48.5"
+      ]
+    ],
+    [
+      "dht:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v28",
+        "h56.2",
+        "v307.1",
+        "h-200.5",
+        "v-58.5"
+      ]
+    ],
+    [
+      "btn:2.l",
+      "uno:2",
+      "green",
+      [
+        "v-8",
+        "h-129.5",
+        "v126"
+      ]
+    ],
+    [
+      "btn:1.l",
+      "uno:GND.3",
+      "black",
+      [
+        "v-8",
+        "v377",
+        "h-206",
+        "v-68.5"
+      ]
+    ],
+    [
+      "pot:SIG",
+      "uno:A0",
+      "green",
+      [
+        "v-10",
+        "h-19",
+        "v-100"
+      ]
+    ],
+    [
+      "pot:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v-18",
+        "h-57",
+        "v-92"
+      ]
+    ],
+    [
+      "pot:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v-26",
+        "h-67.5",
+        "v-84"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

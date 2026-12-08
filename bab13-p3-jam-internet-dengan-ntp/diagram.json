@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 80,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": 80,
+      "left": 260,
+      "attrs": {
+        "pins": "i2c"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:D21",
+      "lcd:SDA",
+      "blue",
+      [
+        "h20",
+        "v-11.9",
+        "h82.7"
+      ]
+    ],
+    [
+      "esp:D22",
+      "lcd:SCL",
+      "yellow",
+      [
+        "h30",
+        "v26.5",
+        "h72.7"
+      ]
+    ],
+    [
+      "esp:VIN",
+      "lcd:VCC",
+      "red",
+      [
+        "h-20",
+        "v91.5",
+        "h185",
+        "v-208.5",
+        "h-6",
+        "h40"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "lcd:GND",
+      "black",
+      [
+        "h12",
+        "v111",
+        "h46.7",
+        "v-228",
+        "h44"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

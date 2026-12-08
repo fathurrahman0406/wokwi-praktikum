@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 300,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "rl",
+      "top": 60,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ly",
+      "top": -2,
+      "left": 515,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lb",
+      "top": 178,
+      "left": 555,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 150,
+      "left": 180,
+      "attrs": {
+        "color": "green"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "rl:IN",
+      "uno:7",
+      "green",
+      []
+    ],
+    [
+      "rl:VCC",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "rl:GND",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "rl:COM",
+      "uno:5V",
+      "red",
+      []
+    ],
+    [
+      "rl:NO",
+      "ly:A",
+      "orange",
+      []
+    ],
+    [
+      "rl:NC",
+      "lb:A",
+      "purple",
+      []
+    ],
+    [
+      "ly:C",
+      "rl:GND",
+      "black",
+      []
+    ],
+    [
+      "lb:C",
+      "uno:GND.3",
+      "black",
+      [
+        "v345",
+        "h-331",
+        "v-73.5"
+      ]
+    ],
+    [
+      "btn:2.r",
+      "uno:2",
+      "green",
+      [
+        "h10",
+        "v98",
+        "h39.5",
+        "v29"
+      ]
+    ],
+    [
+      "btn:2.l",
+      "uno:GND.1",
+      "black",
+      [
+        "h-10",
+        "v88",
+        "h5.5",
+        "v39"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

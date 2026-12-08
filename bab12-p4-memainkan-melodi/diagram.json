@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 260,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz",
+      "top": 100,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 130,
+      "left": 330,
+      "attrs": {
+        "color": "blue"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "bz:2",
+      "uno:8",
+      "orange",
+      [
+        "v12",
+        "h-4",
+        "v73"
+      ]
+    ],
+    [
+      "bz:1",
+      "uno:GND.1",
+      "black",
+      [
+        "v20",
+        "h-51.5",
+        "v65"
+      ]
+    ],
+    [
+      "btn:2.l",
+      "uno:2",
+      "green",
+      [
+        "h-8",
+        "v68",
+        "h-25.5",
+        "v39"
+      ]
+    ],
+    [
+      "btn:1.r",
+      "uno:GND.3",
+      "black",
+      [
+        "h10",
+        "v347",
+        "h-168",
+        "v-38.5"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

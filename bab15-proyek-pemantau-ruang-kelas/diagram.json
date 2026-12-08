@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 150,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": 20,
+      "left": 470,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 150,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 208,
+      "left": 635,
+      "attrs": {
+        "color": "white"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rl",
+      "top": 290.0,
+      "left": 627,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "rl2",
+      "top": 380,
+      "left": 470,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 170,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn",
+      "top": 290,
+      "left": 170,
+      "attrs": {
+        "color": "green"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:D22",
+      "oled:SCL",
+      "yellow",
+      []
+    ],
+    [
+      "esp:D21",
+      "oled:SDA",
+      "blue",
+      []
+    ],
+    [
+      "oled:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "oled:VCC",
+      "esp:3V3",
+      "red",
+      []
+    ],
+    [
+      "dht:SDA",
+      "esp:D15",
+      "green",
+      [
+        "v24.6",
+        "h-143.2"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "esp:3V3",
+      "red",
+      [
+        "v43.6",
+        "h-133.7"
+      ]
+    ],
+    [
+      "dht:GND",
+      "esp:GND.1",
+      "black",
+      [
+        "v34.1",
+        "h-162.5"
+      ]
+    ],
+    [
+      "led:A",
+      "rl:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "esp:D18",
+      "rl:2",
+      "green",
+      [
+        "h28",
+        "v-111.7",
+        "h270.7",
+        "v225",
+        "h-39.6",
+        "v-16.2"
+      ]
+    ],
+    [
+      "led:C",
+      "dht:GND",
+      "black",
+      [
+        "v4",
+        "h-86.2",
+        "v22.9",
+        "v-12"
+      ]
+    ],
+    [
+      "esp:D4",
+      "rl2:IN",
+      "cyan",
+      []
+    ],
+    [
+      "rl2:VCC",
+      "esp:VIN",
+      "red",
+      []
+    ],
+    [
+      "rl2:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ldr:AO",
+      "esp:D34",
+      "green",
+      [
+        "h20",
+        "v-12.4",
+        "h53"
+      ]
+    ],
+    [
+      "ldr:VCC",
+      "esp:VIN",
+      "red",
+      [
+        "h36",
+        "v122.5",
+        "h37"
+      ]
+    ],
+    [
+      "ldr:GND",
+      "esp:GND.2",
+      "black",
+      [
+        "h28",
+        "v103",
+        "h45"
+      ]
+    ],
+    [
+      "btn:1.r",
+      "esp:D13",
+      "green",
+      [
+        "h10",
+        "v-13.5",
+        "h58"
+      ]
+    ],
+    [
+      "btn:2.l",
+      "esp:GND.2",
+      "black",
+      [
+        "h-10",
+        "v38",
+        "h120",
+        "v-61",
+        "h25"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

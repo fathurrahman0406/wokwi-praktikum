@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 60,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ntc-temperature-sensor",
+      "id": "ntc",
+      "top": 330,
+      "left": 20,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "ntc:OUT",
+      "uno:A1",
+      "green",
+      [
+        "h122.5",
+        "v-124"
+      ]
+    ],
+    [
+      "ntc:VCC",
+      "uno:5V",
+      "red",
+      [
+        "h65",
+        "v-114.3"
+      ]
+    ],
+    [
+      "ntc:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "h30",
+        "v-56.2",
+        "h44.5",
+        "v-48.5"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

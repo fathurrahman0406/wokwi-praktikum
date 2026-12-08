@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 330,
+      "left": 330,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-membrane-keypad",
+      "id": "kp",
+      "top": 230,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd",
+      "top": 30,
+      "left": 330,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 208,
+      "left": 445,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled0",
+      "top": 290.0,
+      "left": 437,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 208,
+      "left": 481,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled1",
+      "top": 290.0,
+      "left": 473,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz",
+      "top": 230,
+      "left": 555,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "kp:R1",
+      "uno:9",
+      "blue",
+      [
+        "v10",
+        "h190",
+        "v-268",
+        "h183",
+        "v29"
+      ]
+    ],
+    [
+      "kp:R2",
+      "uno:8",
+      "blue",
+      [
+        "v15",
+        "h180",
+        "v-279",
+        "h193",
+        "v35"
+      ]
+    ],
+    [
+      "kp:R3",
+      "uno:7",
+      "blue",
+      [
+        "v20",
+        "h170.5",
+        "v-290",
+        "h209",
+        "v41"
+      ]
+    ],
+    [
+      "kp:R4",
+      "uno:6",
+      "blue",
+      [
+        "v25",
+        "h161",
+        "v-301",
+        "h218.5",
+        "v47"
+      ]
+    ],
+    [
+      "kp:C1",
+      "uno:5",
+      "green",
+      [
+        "v30",
+        "h151.5",
+        "v-312",
+        "h228",
+        "v53"
+      ]
+    ],
+    [
+      "kp:C2",
+      "uno:4",
+      "green",
+      [
+        "v35",
+        "h142",
+        "v-323",
+        "h237.5",
+        "v59"
+      ]
+    ],
+    [
+      "kp:C3",
+      "uno:3",
+      "green",
+      [
+        "v40",
+        "h132.2",
+        "v-334",
+        "h247",
+        "v65"
+      ]
+    ],
+    [
+      "kp:C4",
+      "uno:2",
+      "green",
+      [
+        "v45",
+        "h122.5",
+        "v-345",
+        "h256.5",
+        "v71"
+      ]
+    ],
+    [
+      "lcd:SDA",
+      "uno:A4",
+      "blue",
+      [
+        "h-10",
+        "v119",
+        "h316",
+        "v360",
+        "h-64",
+        "v-38.5"
+      ]
+    ],
+    [
+      "lcd:SCL",
+      "uno:A5",
+      "yellow",
+      [
+        "h-16",
+        "v119.5",
+        "h332",
+        "v360",
+        "h-64.5",
+        "v-48.5"
+      ]
+    ],
+    [
+      "lcd:VCC",
+      "uno:5V",
+      "red",
+      [
+        "h-22",
+        "v148.5",
+        "h348",
+        "v360",
+        "h-170",
+        "v-58.5"
+      ]
+    ],
+    [
+      "lcd:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "h-28",
+        "v168",
+        "h364",
+        "v360",
+        "h-170.5",
+        "v-68.5"
+      ]
+    ],
+    [
+      "led0:A",
+      "rled0:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled0:2",
+      "uno:11",
+      "green",
+      [
+        "v12",
+        "v-18.8",
+        "h3.6",
+        "v17"
+      ]
+    ],
+    [
+      "led1:A",
+      "rled1:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled1:2",
+      "uno:10",
+      "green",
+      [
+        "v12",
+        "v-18.8",
+        "h-22.9",
+        "v17"
+      ]
+    ],
+    [
+      "led0:C",
+      "led1:C",
+      "black",
+      [
+        "v5",
+        "h36",
+        "v-5"
+      ]
+    ],
+    [
+      "led1:C",
+      "uno:GND.1",
+      "black",
+      [
+        "v5",
+        "h-56",
+        "h5.5",
+        "v84"
+      ]
+    ],
+    [
+      "bz:2",
+      "uno:12",
+      "orange",
+      [
+        "v8",
+        "v-22",
+        "h-127.5",
+        "v39"
+      ]
+    ],
+    [
+      "bz:1",
+      "led1:C",
+      "black",
+      [
+        "v4",
+        "h-86",
+        "v-68"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

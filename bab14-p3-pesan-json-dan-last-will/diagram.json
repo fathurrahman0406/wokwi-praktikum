@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 80,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 120,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 88,
+      "left": 305,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r",
+      "top": 154,
+      "left": 260.5,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-relay-module",
+      "id": "rl",
+      "top": 210,
+      "left": 290,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "dht:SDA",
+      "esp:D15",
+      "green",
+      [
+        "v95.1",
+        "h205.5",
+        "v-110.5",
+        "h-28.7"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "esp:3V3",
+      "red",
+      [
+        "v85.1",
+        "h225",
+        "v-81.5",
+        "h-38.7"
+      ]
+    ],
+    [
+      "dht:GND",
+      "esp:GND.2",
+      "black",
+      [
+        "v8",
+        "h36.2",
+        "v-13.9",
+        "h25"
+      ]
+    ],
+    [
+      "esp:D2",
+      "r:1",
+      "green",
+      [
+        "h10",
+        "v-50.7",
+        "h29.2"
+      ]
+    ],
+    [
+      "r:2",
+      "led:A",
+      "green",
+      [
+        "h10.7",
+        "v-29.7"
+      ]
+    ],
+    [
+      "led:C",
+      "esp:GND.1",
+      "black",
+      [
+        "v99",
+        "h-98.7"
+      ]
+    ],
+    [
+      "esp:D4",
+      "rl:IN",
+      "blue",
+      []
+    ],
+    [
+      "rl:VCC",
+      "esp:VIN",
+      "red",
+      []
+    ],
+    [
+      "rl:GND",
+      "esp:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

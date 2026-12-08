@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 260,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "hc",
+      "top": 80,
+      "left": 140,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 100,
+      "left": 380,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "hc:TRIG",
+      "uno:9",
+      "blue",
+      [
+        "v10",
+        "h1.7",
+        "v84.5"
+      ]
+    ],
+    [
+      "hc:ECHO",
+      "uno:10",
+      "green",
+      [
+        "v20",
+        "h-17.8",
+        "v74.5"
+      ]
+    ],
+    [
+      "hc:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v30",
+        "h-191.3",
+        "v325.5",
+        "h200",
+        "v-78.5"
+      ]
+    ],
+    [
+      "hc:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v30",
+        "h178.7",
+        "v335.5",
+        "h-190.5",
+        "v-88.5"
+      ]
+    ],
+    [
+      "dht:SDA",
+      "uno:2",
+      "green",
+      [
+        "v10",
+        "h-108",
+        "v44.1"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "uno:3.3V",
+      "red",
+      [
+        "v20",
+        "h75",
+        "v310.1",
+        "h-260",
+        "v-93.5"
+      ]
+    ],
+    [
+      "dht:GND",
+      "uno:GND.3",
+      "black",
+      [
+        "v28",
+        "h56.2",
+        "v312.1",
+        "h-241",
+        "v-103.5"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

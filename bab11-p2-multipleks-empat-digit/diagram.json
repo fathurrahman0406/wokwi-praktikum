@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 320,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "seg",
+      "top": 60,
+      "left": 150,
+      "attrs": {
+        "digits": "4",
+        "common": "cathode"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "seg:A",
+      "uno:2",
+      "green",
+      [
+        "v-10",
+        "v206.2",
+        "h70.8",
+        "v69"
+      ]
+    ],
+    [
+      "seg:B",
+      "uno:3",
+      "green",
+      [
+        "v-16",
+        "v206.2",
+        "h22.9",
+        "v75"
+      ]
+    ],
+    [
+      "seg:C",
+      "uno:4",
+      "green",
+      [
+        "v116.2",
+        "h32.6",
+        "v81"
+      ]
+    ],
+    [
+      "seg:D",
+      "uno:5",
+      "green",
+      [
+        "v110.2",
+        "h42.3",
+        "v87"
+      ]
+    ],
+    [
+      "seg:E",
+      "uno:6",
+      "green",
+      [
+        "v104.2",
+        "h42.4",
+        "v93"
+      ]
+    ],
+    [
+      "seg:F",
+      "uno:7",
+      "green",
+      [
+        "v-40",
+        "v206.2",
+        "h13.7",
+        "v99"
+      ]
+    ],
+    [
+      "seg:G",
+      "uno:8",
+      "green",
+      [
+        "v92.2",
+        "h-21.5",
+        "v105"
+      ]
+    ],
+    [
+      "seg:DIG1",
+      "uno:10",
+      "blue",
+      [
+        "v-16",
+        "v170.2",
+        "h-2.6",
+        "v111"
+      ]
+    ],
+    [
+      "seg:DIG2",
+      "uno:11",
+      "blue",
+      [
+        "v-22",
+        "v170.2",
+        "h-40.9",
+        "v117"
+      ]
+    ],
+    [
+      "seg:DIG3",
+      "uno:12",
+      "blue",
+      [
+        "v-28",
+        "v170.2",
+        "h-60",
+        "v123"
+      ]
+    ],
+    [
+      "seg:DIG4",
+      "uno:13",
+      "blue",
+      [
+        "v68.2",
+        "h-79.1",
+        "v129"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

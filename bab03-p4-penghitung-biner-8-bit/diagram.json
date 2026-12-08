@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 300,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 68,
+      "left": 125,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled0",
+      "top": 150.0,
+      "left": 117,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 68,
+      "left": 167,
+      "attrs": {
+        "color": "orange"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled1",
+      "top": 150.0,
+      "left": 159,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 68,
+      "left": 209,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled2",
+      "top": 150.0,
+      "left": 201,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 68,
+      "left": 251,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled3",
+      "top": 150.0,
+      "left": 243,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led4",
+      "top": 68,
+      "left": 293,
+      "attrs": {
+        "color": "cyan"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled4",
+      "top": 150.0,
+      "left": 285,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led5",
+      "top": 68,
+      "left": 335,
+      "attrs": {
+        "color": "blue"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled5",
+      "top": 150.0,
+      "left": 327,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led6",
+      "top": 68,
+      "left": 377,
+      "attrs": {
+        "color": "purple"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled6",
+      "top": 150.0,
+      "left": 369,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led7",
+      "top": 68,
+      "left": 419,
+      "attrs": {
+        "color": "white"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled7",
+      "top": 150.0,
+      "left": 411,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "led0:A",
+      "rled0:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled0:2",
+      "uno:9",
+      "green",
+      [
+        "v97.2",
+        "h72.6",
+        "v23"
+      ]
+    ],
+    [
+      "led1:A",
+      "rled1:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled1:2",
+      "uno:8",
+      "green",
+      [
+        "v89.2",
+        "h40.6",
+        "v31"
+      ]
+    ],
+    [
+      "led2:A",
+      "rled2:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled2:2",
+      "uno:7",
+      "green",
+      [
+        "v81.2",
+        "h14.6",
+        "v39"
+      ]
+    ],
+    [
+      "led3:A",
+      "rled3:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled3:2",
+      "uno:6",
+      "green",
+      [
+        "v65.2",
+        "h-17.9",
+        "v55"
+      ]
+    ],
+    [
+      "led4:A",
+      "rled4:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled4:2",
+      "uno:5",
+      "green",
+      [
+        "v73.2",
+        "h-50.4",
+        "v47"
+      ]
+    ],
+    [
+      "led5:A",
+      "rled5:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled5:2",
+      "uno:4",
+      "green",
+      [
+        "v81.2",
+        "h-82.9",
+        "v39"
+      ]
+    ],
+    [
+      "led6:A",
+      "rled6:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled6:2",
+      "uno:3",
+      "green",
+      [
+        "v89.2",
+        "h-115.4",
+        "v31"
+      ]
+    ],
+    [
+      "led7:A",
+      "rled7:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled7:2",
+      "uno:2",
+      "green",
+      [
+        "v97.2",
+        "h-147.9",
+        "v23"
+      ]
+    ],
+    [
+      "led0:C",
+      "led1:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led1:C",
+      "led2:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led2:C",
+      "led3:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led3:C",
+      "led4:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led4:C",
+      "led5:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led5:C",
+      "led6:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led6:C",
+      "led7:C",
+      "black",
+      [
+        "v5",
+        "h42",
+        "v-5"
+      ]
+    ],
+    [
+      "led0:C",
+      "uno:GND.1",
+      "black",
+      [
+        "v5",
+        "h35.5",
+        "v194"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

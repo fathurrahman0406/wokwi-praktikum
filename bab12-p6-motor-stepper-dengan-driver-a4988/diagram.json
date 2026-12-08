@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 300,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-a4988",
+      "id": "drv",
+      "top": 70,
+      "left": 320,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "mt",
+      "top": 40,
+      "left": 470,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "drv:STEP",
+      "uno:3",
+      "green",
+      []
+    ],
+    [
+      "drv:DIR",
+      "uno:4",
+      "blue",
+      []
+    ],
+    [
+      "drv:RESET",
+      "drv:SLEEP",
+      "gray",
+      []
+    ],
+    [
+      "drv:2B",
+      "mt:A-",
+      "green",
+      []
+    ],
+    [
+      "drv:2A",
+      "mt:A+",
+      "black",
+      []
+    ],
+    [
+      "drv:1A",
+      "mt:B+",
+      "red",
+      []
+    ],
+    [
+      "drv:1B",
+      "mt:B-",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

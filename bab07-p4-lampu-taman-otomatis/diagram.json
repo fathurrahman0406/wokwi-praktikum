@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 280,
+      "left": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 150,
+      "left": 60,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led0",
+      "top": 108,
+      "left": 275,
+      "attrs": {
+        "color": "white"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rled0",
+      "top": 190.0,
+      "left": 267,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "ldr:DO",
+      "uno:7",
+      "blue",
+      [
+        "h-8",
+        "v-59.2",
+        "h225",
+        "v169"
+      ]
+    ],
+    [
+      "ldr:AO",
+      "uno:A0",
+      "green",
+      [
+        "h-50",
+        "v350.5",
+        "h286",
+        "v-48.5"
+      ]
+    ],
+    [
+      "ldr:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "h-40",
+        "v321",
+        "h237.5",
+        "v-38.5"
+      ]
+    ],
+    [
+      "ldr:VCC",
+      "uno:5V",
+      "red",
+      [
+        "h-30",
+        "v301",
+        "h218",
+        "v-28.5"
+      ]
+    ],
+    [
+      "led0:A",
+      "rled0:1",
+      "green",
+      [
+        "v20"
+      ]
+    ],
+    [
+      "rled0:2",
+      "uno:9",
+      "green",
+      [
+        "v37.2",
+        "h-47.4",
+        "v23"
+      ]
+    ],
+    [
+      "led0:C",
+      "uno:GND.1",
+      "black",
+      [
+        "v90",
+        "h-84.5",
+        "v49"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

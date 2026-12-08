@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 60,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led",
+      "top": 108,
+      "left": 365,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r",
+      "top": 184,
+      "left": 320.5,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 200,
+      "left": 60,
+      "rotate": 270,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:D2",
+      "r:1",
+      "green",
+      [
+        "h10",
+        "v-0.7",
+        "h-2.8",
+        "h12"
+      ]
+    ],
+    [
+      "r:2",
+      "led:A",
+      "green",
+      [
+        "h10.7",
+        "v-39.7"
+      ]
+    ],
+    [
+      "led:C",
+      "esp:GND.1",
+      "black",
+      [
+        "v59",
+        "h-78.7"
+      ]
+    ],
+    [
+      "pot:SIG",
+      "esp:D34",
+      "green",
+      [
+        "h14",
+        "v-125.9",
+        "h64.5"
+      ]
+    ],
+    [
+      "pot:VCC",
+      "esp:3V3",
+      "red",
+      [
+        "h8",
+        "v-39",
+        "h15.5",
+        "v110",
+        "h190",
+        "v-81.5",
+        "h-38.7"
+      ]
+    ],
+    [
+      "pot:GND",
+      "esp:GND.2",
+      "black",
+      [
+        "h20",
+        "v-40",
+        "h58.5"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

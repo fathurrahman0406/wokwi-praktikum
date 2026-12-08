@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 260,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 70,
+      "left": 300,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "dht:SDA",
+      "uno:2",
+      "green",
+      [
+        "v10",
+        "h-28",
+        "v74.1"
+      ]
+    ],
+    [
+      "dht:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v20",
+        "h45",
+        "v295.1",
+        "h-140",
+        "v-48.5"
+      ]
+    ],
+    [
+      "dht:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v28",
+        "h26.2",
+        "v297.1",
+        "h-140.5",
+        "v-58.5"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

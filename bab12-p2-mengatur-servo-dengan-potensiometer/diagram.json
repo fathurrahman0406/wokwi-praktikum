@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 280,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo",
+      "top": 80,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 560,
+      "left": 250,
+      "rotate": 180,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "servo:PWM",
+      "uno:9",
+      "orange",
+      [
+        "h-77",
+        "v140"
+      ]
+    ],
+    [
+      "servo:V+",
+      "uno:5V",
+      "red",
+      [
+        "h-40",
+        "v85.5",
+        "h120",
+        "v285",
+        "h-160",
+        "v-38.5"
+      ]
+    ],
+    [
+      "servo:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "h-50",
+        "v105",
+        "h140",
+        "v285",
+        "h-160.5",
+        "v-48.5"
+      ]
+    ],
+    [
+      "pot:SIG",
+      "uno:A0",
+      "green",
+      [
+        "v-10",
+        "h-19",
+        "v-90"
+      ]
+    ],
+    [
+      "pot:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v-18",
+        "h-57",
+        "v-82"
+      ]
+    ],
+    [
+      "pot:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v-26",
+        "h-67.5",
+        "v-74"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 60,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot",
+      "top": 330,
+      "left": 250,
+      "rotate": 180,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "pot:SIG",
+      "uno:A0",
+      "green",
+      [
+        "v-10",
+        "h-19",
+        "v-80"
+      ]
+    ],
+    [
+      "pot:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v-18",
+        "h-57",
+        "v-72"
+      ]
+    ],
+    [
+      "pot:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v-26",
+        "h-67.5",
+        "v-64"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

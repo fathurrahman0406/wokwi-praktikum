@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 260,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw",
+      "top": 130,
+      "left": 226,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "sw:1a",
+      "uno:9",
+      "green",
+      [
+        "v8",
+        "h-11.1",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:2a",
+      "uno:8",
+      "green",
+      [
+        "v8",
+        "h-10.7",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:3a",
+      "uno:7",
+      "green",
+      [
+        "v8",
+        "h-4.3",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:4a",
+      "uno:6",
+      "green",
+      [
+        "v8",
+        "h-4.4",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:5a",
+      "uno:5",
+      "green",
+      [
+        "v8",
+        "h-4.5",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:6a",
+      "uno:4",
+      "green",
+      [
+        "v8",
+        "h-4.6",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:7a",
+      "uno:3",
+      "green",
+      [
+        "v8",
+        "h-4.7",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:8a",
+      "uno:2",
+      "green",
+      [
+        "v8",
+        "h-4.8",
+        "v79.7"
+      ]
+    ],
+    [
+      "sw:1b",
+      "sw:2b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:2b",
+      "sw:3b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:3b",
+      "sw:4b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:4b",
+      "sw:5b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:5b",
+      "sw:6b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:6b",
+      "sw:7b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:7b",
+      "sw:8b",
+      "black",
+      [
+        "v-8",
+        "h9.6",
+        "v8"
+      ]
+    ],
+    [
+      "sw:1b",
+      "uno:GND.1",
+      "black",
+      [
+        "v-8",
+        "h-74.1",
+        "h15.5",
+        "v144"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

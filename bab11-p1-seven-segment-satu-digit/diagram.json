@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 300,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "seg",
+      "top": 60,
+      "left": 200,
+      "attrs": {
+        "common": "cathode"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "seg:E",
+      "uno:6",
+      "green",
+      [
+        "h-10",
+        "v98.2",
+        "h64",
+        "v79"
+      ]
+    ],
+    [
+      "seg:D",
+      "uno:5",
+      "green",
+      [
+        "h-10",
+        "v104.2",
+        "h63.9",
+        "v73"
+      ]
+    ],
+    [
+      "seg:C",
+      "uno:4",
+      "green",
+      [
+        "h10",
+        "v110.2",
+        "h34.2",
+        "v67"
+      ]
+    ],
+    [
+      "seg:DP",
+      "uno:9",
+      "green",
+      [
+        "h10",
+        "v116.2",
+        "h-29.9",
+        "v61"
+      ]
+    ],
+    [
+      "seg:G",
+      "uno:8",
+      "blue",
+      [
+        "v-10",
+        "h-24.5",
+        "v216.2",
+        "h53",
+        "v39"
+      ]
+    ],
+    [
+      "seg:F",
+      "uno:7",
+      "blue",
+      [
+        "v-16",
+        "h-42.1",
+        "v216.2",
+        "h77",
+        "v45"
+      ]
+    ],
+    [
+      "seg:A",
+      "uno:2",
+      "blue",
+      [
+        "v-22",
+        "h56.7",
+        "v216.2",
+        "h6.5",
+        "v51"
+      ]
+    ],
+    [
+      "seg:B",
+      "uno:3",
+      "blue",
+      [
+        "v-28",
+        "h55.1",
+        "v216.2",
+        "h-11",
+        "v57"
+      ]
+    ],
+    [
+      "seg:COM.1",
+      "uno:GND.1",
+      "black",
+      [
+        "v40",
+        "h-73.7",
+        "h25.5",
+        "v137.2"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

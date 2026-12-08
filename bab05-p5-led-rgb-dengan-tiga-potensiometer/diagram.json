@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "author": "Tim Penulis Penuntun Praktikum Wokwi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 300,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb",
+      "top": 40,
+      "left": 239,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rR",
+      "top": 170.5,
+      "left": 167,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rG",
+      "top": 170.5,
+      "left": 232,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rB",
+      "top": 170.5,
+      "left": 287,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p0",
+      "top": 570,
+      "left": 205,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p1",
+      "top": 570,
+      "left": 295,
+      "rotate": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "p2",
+      "top": 570,
+      "left": 385,
+      "rotate": 180,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "rgb:R",
+      "rR:1",
+      "red",
+      [
+        "h-47.1",
+        "v66.5"
+      ]
+    ],
+    [
+      "rgb:G",
+      "rG:1",
+      "green",
+      [
+        "h6",
+        "h-6",
+        "v66.5"
+      ]
+    ],
+    [
+      "rgb:B",
+      "rB:1",
+      "blue",
+      [
+        "h45.7",
+        "v66.5"
+      ]
+    ],
+    [
+      "rR:2",
+      "uno:11",
+      "red",
+      [
+        "v50.7",
+        "h3.6",
+        "v49"
+      ]
+    ],
+    [
+      "rG:2",
+      "uno:10",
+      "green",
+      [
+        "v58.7",
+        "h-51.9",
+        "v41"
+      ]
+    ],
+    [
+      "rB:2",
+      "uno:9",
+      "blue",
+      [
+        "v50.7",
+        "h-97.4",
+        "v49"
+      ]
+    ],
+    [
+      "rgb:COM",
+      "uno:GND.1",
+      "black",
+      [
+        "h-92",
+        "h10.5",
+        "v215"
+      ]
+    ],
+    [
+      "p0:SIG",
+      "uno:A0",
+      "green",
+      [
+        "v-46.5",
+        "h26",
+        "v-43.5"
+      ]
+    ],
+    [
+      "p1:SIG",
+      "uno:A1",
+      "green",
+      [
+        "v-53.5",
+        "h-54.5",
+        "v-36.5"
+      ]
+    ],
+    [
+      "p2:SIG",
+      "uno:A2",
+      "green",
+      [
+        "v-60.5",
+        "h-135",
+        "v-29.5"
+      ]
+    ],
+    [
+      "p0:VCC",
+      "p1:VCC",
+      "red",
+      [
+        "v-22",
+        "h90",
+        "v22"
+      ]
+    ],
+    [
+      "p0:GND",
+      "p1:GND",
+      "black",
+      [
+        "v-30",
+        "h90",
+        "v30"
+      ]
+    ],
+    [
+      "p1:VCC",
+      "p2:VCC",
+      "red",
+      [
+        "v-22",
+        "h90",
+        "v22"
+      ]
+    ],
+    [
+      "p1:GND",
+      "p2:GND",
+      "black",
+      [
+        "v-30",
+        "h90",
+        "v30"
+      ]
+    ],
+    [
+      "p0:VCC",
+      "uno:5V",
+      "red",
+      [
+        "v-22",
+        "h-42",
+        "h30",
+        "v-68"
+      ]
+    ],
+    [
+      "p0:GND",
+      "uno:GND.2",
+      "black",
+      [
+        "v-30",
+        "h-72",
+        "h49.5",
+        "v-60"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}
